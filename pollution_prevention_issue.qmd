@@ -114,13 +114,13 @@ voluntary_reduction <- data_pollutant_info$voluntary_reduction
 # Build first_paragraph
 if (params$ice == "Issue") {
   first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ",
+    "The Ministry of Environment in collaboration with the ",
     string_health_authority, " has issued a Pollution Prevention Notice within ", params$burnRestrictionArea,
     " due to elevated ", string_pollutant_expansion, "."
   )
 } else if (params$ice == "Continue") {
   first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ",
+    "The Ministry of Environment in collaboration with the ",
     string_health_authority, " issued Pollution Prevention Notice within ", params$burnRestrictionArea,
     " on ", format(as.Date(params$issuedate), "%B %d, %Y"),
     ". The warning remains in effect due to elevated ", string_pollutant_expansion, "."
