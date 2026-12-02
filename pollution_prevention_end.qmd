@@ -82,7 +82,7 @@ pollutant_info <- pollutant_tbl |> filter(pollutant == "PM25")
 pollutantExpansion  <- pollutant_info$pollutantExpansion
 
   first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ", string_health_authority,
+    "The Ministry of Environment in collaboration with the ", string_health_authority,
     " has ended the Pollution Prevention Notice and open burning restrictions within ",
     params$burnRestrictionArea,
     " that were issued on ",

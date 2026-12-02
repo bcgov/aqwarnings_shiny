@@ -168,13 +168,13 @@ string_level_action_first_paragraph <- level_text$action_first_paragraph
 # Build first_paragraph
 if (params$ice == "Issue") {
   first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ",
+    "The Ministry of Environment in collaboration with the ",
     string_health_authority, " has issued an Air Quality Warning for ", params$location,
     " due to ", string_level_intro_description, string_pollutant_expansion, "."
   )
 } else if (params$ice == "Continue") {
   first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ",
+    "The Ministry of Environment in collaboration with the ",
     string_health_authority, " issued an Air Quality Warning for ", params$location,
     " on ", format(as.Date(params$issuedate), "%B %d, %Y"),
     ". The warning remains in effect due to elevated ", string_pollutant_expansion, "."

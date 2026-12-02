@@ -94,13 +94,13 @@ pollutantExpansion  <- pollutant_info$pollutantExpansion
 
 if (params$burnRestrictionStatus == 0 | params$burnRestrictionStatus == 2) {
 first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ", string_health_authority,
+    "The Ministry of Environment in collaboration with the ", string_health_authority,
     " has ended the Air Quality Warning that was issued on ", format(as.Date(params$issuedate), "%B %d, %Y"), " for ", params$location,
     " due to elevated levels of ", pollutantExpansion, "."
   )
 } else {
   first_paragraph <- paste0(
-    "The Ministry of Environment and Parks in collaboration with the ", string_health_authority,
+    "The Ministry of Environment in collaboration with the ", string_health_authority,
     " has ended the Air Quality Warning and open burning restrictions that were issued on ",
     format(as.Date(params$issuedate), "%B %d, %Y"), " for ",
     params$location," due to elevated levels of ", pollutantExpansion, "."
